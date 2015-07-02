@@ -10,8 +10,8 @@
   * For simplicity, give the database the same name as your project on Heroku.
   * Create a user for your web server to connect using. Pick a strong, random password - you won't need to memorise it. You will need it in a few steps, however, so copy it somewhere temporary. **NEVER** check-in passwords into version control.
 1. Create a new application on GitHub. https://github.com/settings/applications/new
-  * Set homepage URL to `https://chat-grad-project-<name>.herokuapp.com`.
-  * Set Authorization callback URL to `https://chat-grad-project-<name>.herokuapp.com/oauth`.
+  * Set the homepage URL to `https://chat-grad-project-<name>.herokuapp.com`.
+  * Set the authorization callback URL to `https://chat-grad-project-<name>.herokuapp.com/oauth`.
 1. Go to your project's settings on Heroku.
   * Click "Reveal config vars".
   * Add a variable with the key `DB_URI` and the value of the URI to your database in MongoLab, including the username and password you created earlier. e.g. `mongodb://<dbuser>:<dbpassword>@ds027491.mongolab.com:27491/chat-grad-project`. The URI for your database can be found on the database management page on MongoLabs.
