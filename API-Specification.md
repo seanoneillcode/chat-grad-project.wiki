@@ -47,13 +47,17 @@
 
 # Group users
 
-POST /groups/stag-do/users
-	add bob to group
-	{ user: 'bob' }
+`PUT /groups/stag-do/users/bob`
+* Adds user `bob` to the `stag-do` group.
+* Returns 201 if `bob` was successfully added to the group.
+* Returns 200 if `bob` was already in the group.
+* Returns 404 if the group doesn't exist.
 
-GET /groups/stag-do/users
-	get users in group
-	['bob', ...]
+`GET /groups/stag-do/users`
+* Gets the users in the group
+* Returns 404 if the group doesn't exist.
+* Example response body: `['bob', ...]`
 
-DELETE /groups/stag-do/users/bob
-	remove bob from group
+`DELETE /groups/stag-do/users/bob`
+* Removes user `bob` from the `stag-do` group.
+* Returns 404 if the group doesn't exist.
