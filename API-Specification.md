@@ -22,33 +22,30 @@
 * Returns 404 if there is no existing conversation with `bob`.
 * Example response body: `[{ sent: 123456, body: 'Hello!', seen: true, from: 'bob' }, ...]`
 
-GET /conversations/stag-do
-	get messages from stag do group conversation
-	[{ sent: 123456, body: 'Hello!', seen: true, from: 'bob' }, ...]
+# Groups
 
+`PUT /groups/stag-do`
+* Creates a new group or updates an existing one.
+* Body is a JSON object containing:
+  * A `title` field containing a string of the title of the group.
+* Example request body: `{ title: '#yolo' }`
+* Returns 201 if a new group was created.
+* Returns 200 if an existing group was updated.
 
-// Groups
+`GET /groups`
+* Gets the list of groups for the authenticated user as a JSON array.
+* Example response body: `[{ id: 'stag-do', title: '#yolo' }, ...]`
 
-POST /groups
-	create group
-	{ id: 'stag-do', title: '#yolo' }
+`GET /groups/stag-do`
+* Gets details of a group as a JSON object.
+* Returns 404 if the group doesn't exist.
+* Example response body: `{ id: 'stag-do', title: '#yolo' }`
 
-GET /groups
-	get groups I am in
-	[{ id: 'stag-do', title: '#yolo' }, ...]
+`DELETE /groups/stag-do`
+* Removes a group
+* Returns 404 if the group doesn't exist.
 
-GET /groups/stag-do
-	get details of group (title?)
-	{ id: 'stag-do', title: '#yolo' }
-
-PUT /groups/stag-do
-	update details of group
-	{ title: '#yolo' }
-
-DELETE /groups/stag-do
-	remove group
-
-// Group users
+# Group users
 
 POST /groups/stag-do/users
 	add bob to group
