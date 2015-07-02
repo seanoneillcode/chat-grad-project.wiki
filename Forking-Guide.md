@@ -13,7 +13,7 @@
 1. Create a database.
   * Pick "Single-node" and choose the free, sandbox, option.
   * For simplicity, give the database the same name as your project on Heroku.
-  * Create a user for your web server to connect using. Pick a strong, random password - you won't need to remember it after you've finished following this guide. You will need it in a few steps, however, so make a copy it somewhere temporary.
+  * Create a user for your web server to connect using. Pick a strong, random password - you won't need to memorise it. You will need it in a few steps, however, so make a copy it somewhere temporary.
 1. Create a new application on GitHub. https://github.com/settings/applications/new
   * Set homepage URL to `https://chat-grad-project-<name>.herokuapp.com`.
   * Set Authorization callback URL to `https://chat-grad-project-<name>.herokuapp.com/oauth`.
