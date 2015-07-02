@@ -19,6 +19,7 @@
 
 `GET /conversations/bob`
 * Gets the messages in conversation with `bob`. This includes both the messages sent by `bob` and to `bob`.
+* The messages are ordered in reverse chronological order. i.e. the most recent message is the first message in the array.
 * Returns 404 if there is no existing conversation with `bob`.
 * Example response body: `[{ sent: 123456, body: 'Hello!', seen: true, from: 'bob' }, ...]`
 
